@@ -4,6 +4,7 @@ name: Ansagen automatisch bereitstellen
     branches: [main]
     paths:
       - Ansagen.csv
+      - Ansagetexte.csv
       - Ansagen_Audio/**
       - tools/update-announcements.py
       - .github/workflows/ansagen.yml
