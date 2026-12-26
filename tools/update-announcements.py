@@ -21,6 +21,19 @@ def update(root,repository='MEITZNER/viacore-update'):
     def meta(path,url):
         b=path.read_bytes();return {'url':url,'sha256':hashlib.sha256(b).hexdigest(),'bytes':len(b)}
     base=f'https://raw.githubusercontent.com/{repository}/main/'
+    texts=root/'Ansagetexte.csv'
+    with texts.open(encoding='utf-8-sig',newline='') as f: buttons=list(csv.reader(f,delimiter=';'))
+    if not buttons or buttons[0]!=['Button','Ansage','Gong','Gongdatei','Pause_s']:raise ValueError('Ansagetexte.csv: Kopfzeile ungueltig')
+    labels=set()
+    for number,row in enumerate(buttons[1:],2):
+        if len(row)!=5 or not row[0] or row[0] in labels:raise ValueError(f'Ansagetexte Zeile {number}: Spalten/Buttonname pruefen')
+        labels.add(row[0]);gong=row[2].lower() in ('ja','1')
+        if row[2].lower() not in ('ja','nein','1','0',''):raise ValueError(f'Ansagetexte Zeile {number}: Gong ja/nein')
+        if gong and not row[3] or not gong and not row[1]:raise ValueError(f'Ansagetexte Zeile {number}: Audiodatei fehlt')
+        pause=float((row[4] or '0').replace(',','.'))
+        if not math.isfinite(pause) or not 0<=pause<=10:raise ValueError(f'Ansagetexte Zeile {number}: Pause 0 bis 10 Sekunden')
+    if len(labels)>500:raise ValueError('Ansagetexte: hoechstens 500 Buttons')
+    data['texts']=meta(texts,base+'Ansagetexte.csv')
     data['schemaVersion']=1;data['rules']=meta(rules,base+'Ansagen.csv');data['files']=[];seen=set()
     for path in sorted((root/'Ansagen_Audio').glob('*')):
         if not path.is_file() or path.suffix.lower() not in ('.wav','.mp3','.m4a','.aac','.ogg'):continue

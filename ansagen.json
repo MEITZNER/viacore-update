@@ -10,5 +10,10 @@
     "sha256": "7ce7017b651793b2d576a5d2553e3f99b4985b83372b7e66588f0be0d641ebca",
     "bytes": 1059539
   },
-  "files": []
+  "files": [],
+  "texts": {
+    "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagetexte.csv",
+    "sha256": "2899ee585ad3d45ac9e6be3f31e1ac35178792f4f8eeb867f143259b0706ec2d",
+    "bytes": 40
+  }
 }
