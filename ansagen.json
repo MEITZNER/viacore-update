@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "package": {
+    "url": "https://github.com/MEITZNER/viacore-update/releases/download/v4.012/ViaCore_Ansagepaket_11032_v1.zip",
+    "sha256": "fa22d9d51a52f59f4c3a99e814ef533886b45b617e84b8ee9de54743dec7e462",
+    "bytes": 62412579
+  },
+  "rules": {
+    "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen.csv",
+    "sha256": "7ce7017b651793b2d576a5d2553e3f99b4985b83372b7e66588f0be0d641ebca",
+    "bytes": 1059539
+  },
+  "files": []
+}
