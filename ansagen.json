@@ -12,10 +12,58 @@
   },
   "files": [
     {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/Anweisungen_Fahrpersonal.mp3",
+      "sha256": "d1465c224d9003c4df8e2a33d7348820083e93ec094efe944b7a0fb5fcfa2508",
+      "bytes": 153191,
+      "name": "Anweisungen_Fahrpersonal.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/Durchgehen.mp3",
+      "sha256": "df491000c6ab73805bc64f5d9d5110c9c74256d674c5910c1d60965e9135cf7a",
+      "bytes": 48283,
+      "name": "Durchgehen.mp3"
+    },
+    {
       "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/Endpunkt.mp3",
       "sha256": "62402013aba71fe18d5ad8f3b22cce608487619c3ae36e163e50938bc1da1b5d",
       "bytes": 61405,
       "name": "Endpunkt.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/Essen_Trinken_verboten.mp3",
+      "sha256": "9a8d1c61ecf32406af99189487edc756759c08746ffd0af3ba11fe38a5887e0a",
+      "bytes": 107216,
+      "name": "Essen_Trinken_verboten.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/Fahrausweis_vorzeigen.mp3",
+      "sha256": "ca5ce7a7f96f0ce8ebec9f3b5f8a6d9bb9f6c6f5d0e616e0a496f380b91e6da4",
+      "bytes": 112231,
+      "name": "Fahrausweis_vorzeigen.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/F%C3%BC%C3%9Fe_vom_Sitz.mp3",
+      "sha256": "154bf724c1355992287b689c51e82f87a438cea3f39f46dcb3eec992533d4611",
+      "bytes": 94259,
+      "name": "Füße_vom_Sitz.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/Haltewunschtaster_dr%C3%BCcken.mp3",
+      "sha256": "99cb315466c3cb75123bac951d8f976005314680f3508a6978bf44c021858900",
+      "bytes": 62494,
+      "name": "Haltewunschtaster_drücken.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/T%C3%BCr3_Taster.mp3",
+      "sha256": "3aa9a324f026133a5e9ef66f4e01752bf18afbdaa1953c92755823f67653c57f",
+      "bytes": 80466,
+      "name": "Tür3_Taster.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/T%C3%BCrbereich_freihalten.mp3",
+      "sha256": "8f8fd5686dcac920200fb3f1a412b61c541decf618077480509da8b97bf104c7",
+      "bytes": 53299,
+      "name": "Türbereich_freihalten.mp3"
     }
   ],
   "texts": {
