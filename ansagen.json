@@ -54,6 +54,24 @@
       "name": "Haltewunschtaster_drücken.mp3"
     },
     {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/Herzlich_willkommen.mp3",
+      "sha256": "911ba529120cf49e678945397ce71e7e357a9d06fc85d0833ba5c50b9a2d6d23",
+      "bytes": 182866,
+      "name": "Herzlich_willkommen.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/N%C3%A4chste_Haltestelle.mp3",
+      "sha256": "39b8af93469668a8bb74ad0492b6437eb7d5a37ed715176f58b993bad158e5e5",
+      "bytes": 43268,
+      "name": "Nächste_Haltestelle.mp3"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/N%C3%A4chster_Halt.mp3",
+      "sha256": "8342c9122d16f1c4ec9f49e279f4ba765538c6450236035ca1eea1cb454636c1",
+      "bytes": 36581,
+      "name": "Nächster_Halt.mp3"
+    },
+    {
       "url": "https://raw.githubusercontent.com/MEITZNER/viacore-update/main/Ansagen_Audio/T%C3%BCr3_Taster.mp3",
       "sha256": "3aa9a324f026133a5e9ef66f4e01752bf18afbdaa1953c92755823f67653c57f",
       "bytes": 80466,
