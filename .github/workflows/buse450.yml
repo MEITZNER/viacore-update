@@ -1,0 +1,31 @@
+name: BUSE 450 Anzeigenpaket
+'on':
+  push:
+    branches: [main]
+    paths:
+      - BUSE/450/PANEL*.HEX
+      - BUSE/450/fahrziele.csv
+      - tools/update-buse.py
+      - .github/workflows/buse450.yml
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: viacore-buse450
+  cancel-in-progress: false
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: main
+      - run: python3 tools/update-buse.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add BUSE/450/paket.json BUSE/450/zielliste.csv
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "BUSE 450 Anzeigenpaket aktualisiert"
+          git pull --rebase origin main
+          git push origin HEAD:main
