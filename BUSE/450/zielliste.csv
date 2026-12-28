@@ -1,0 +1,155 @@
+Zielcode;Frontanzeige;Seite rechts
+0001;Sonderfahrt;Sonderfahrt
+0002;Dienstfahrt;NICHT einsteigen! / Dienstfahrt
+0003;Schulbus;Schulbus
+0004;Besetzt / KEIN einstieg!!!;Besetzt / KEIN einstieg!!!
+0005;Pause / Bitte NICHT stören!;Pause / Bitte NICHT stören!
+0006;Einsatzwagen;Einsatzwagen
+0007;Steckschild beachten!;Steckschild beachten!
+0008;Ich habe / Feierabend!;Ich habe / Feierabend! | Ich galoppiere / davon ...
+0009;Werkstattfahrt;NICHT einsteigen! / Werkstattfahrt
+0010;Schienen- / Ersatzverkehr;Schienen- / Ersatzverkehr
+0011;Bus endet hier;Bus endet hier
+0012;Busschule;Busschule
+0013;OVG Bollmeyer / Bünde;OVG Bollmeyer / Bünde
+0014;Stadtverkehr / Bünde;Stadtverkehr / Bünde
+0015;Taxibus;Taxibus
+0016;Tach ... | Du | hast | wirklich | sehr | viel | Zeit | wenn | du DAS | hier | ALLES | durchliest :-);Tach ... | Du | hast | wirklich | sehr | viel | Zeit | wenn | du DAS | hier | ALLES | durchliest :-)
+0017;Moin Moin!;Moin Moin!
+0018;Hallöchen :-) | WIR sind die NEUEN ! | MEITZNER / Verkehrsgesellschaft;Hallöchen :-) | WIR sind die NEUEN ! | MEITZNER
+0019;Guten Morgen! | Wir wünschen einen / guten Start in den Tag! | MEITZNER / Verkehrsgesellschaft;Guten Morgen! | Wir wünschen einen / guten Start in den Tag! | MEITZNER
+0020;Gute Nacht! | Wir wünschen eine / erholsame Nacht! | MEITZNER / Verkehrsgesellschaft;Gute Nacht! | Wir wünschen eine / erholsame Nacht! | MEITZNER
+0021;Frohe Weihnachten!;Frohe Weihnachten!
+0022;Frohes Neues! | Frohes Neues Jahr / 2027;Frohes Neues! / 2027
+0023;Fahrzeug DEFEKT;Fahrzeug DEFEKT
+0024;Hallo Bünde!;Hallo Bünde!
+0025;Hallo Hiddenhausen!;Hallo Hiddenhausen!
+0026;Hallo Bielefeld!;Hallo Bielefeld!
+0027;Hallo Osnabrück!;Hallo Osnabrück!
+0028;Linienbus;Linienbus
+0029;Linienverkehr;Linienverkehr
+0030;Ersatzbus;Ersatzbus
+0050;Ich habe fertig!;Ich habe fertig!
+0051;Ich bin müde...;Ich bin müde...
+0052;Ben MEITZNER | Junior Chef kommt!;Ben MEITZNER | Junior Chef kommt!
+0140;Randringhausen- / Stift Quernheim;Randringhausen- / Stift Quernheim
+0800;Randringhausen- / Stift Quernheim;Randringhausen- / Stift Quernheim
+0801;Randringhausen- / Bünde;Randringhausen- / Bünde
+0802;Oberbauerschaft / Lübbecke;Oberbauerschaft / Lübbecke
+0803;Oberbauerschaft- / Dünne - Bünde;Oberbauerschaft- / Dünne - Bünde
+0804;Bieren-Schwenningdorf / Rödinghausen;Bieren- / Schwenningdorf
+0805;Rödinghausen / Bieren - Bünde;Rödinghausen / Bieren - Bünde
+0806;Häver / Stift Quernheim;Häver / Stift Quernheim
+0807;Häver - Bünde;Häver - Bünde
+0808;Bünde;Bünde
+0809;Kirchlengern / Häver;Kirchlengern / Häver
+0810;Bünde / Museumsplatz;Bünde / Museumsplatz
+0811;Bünde / Ennigloh-Nord;Bünde / Ennigloh-Nord | Anschluss / Rödinghausen
+0812;Bünde - Bustedt;Bünde - Bustedt
+0813;Bünde / Ennigloh-Süd;Bünde / Ennigloh-Süd | Anschluss / Rödinghausen
+0814;Bünde / Südlengern;Bünde / Südlengern
+0815;Bünde / Spradow;Bünde / Spradow
+0816;Bünde - Hunnebrock;Bünde / Hunnebrock
+0817;Bünde / Schulzentrum Nord;Bünde / Schulzentrum Nord
+0818;Ennigloh Grundschule;Ennigloh Grundschule
+0820;Bünde / Schulzentrum;Bünde / Schulzentrum
+0822;Ennigloh Schulzentrum / Wirtsheide;Ennigloh / Schulzentrum Nord | Ennigloh / Wirtsheide
+0823;Bünde- / Spradow;Bünde- / Spradow
+0827;Bünde - Dünne;Bünde / Dünne | Anschluss / Rödinghausen
+0835;Lübbecke / Dünnerholz;Lübbecke / Dünnerholz
+0837;Bünde - / Oberbauerschaft;Bünde - / Oberbauerschaft
+0840;Schulverkehr;Schulverkehr
+0841;Grundschule / Spradow;Grundschule / Spradow
+0845;Oberbauerschaft;Oberbauerschaft
+0846;Rehmerloh;Rehmerloh
+0847;Dünne-Bünde;Dünne-Bünde
+0857;Schienenersatzverkehr;Schienen- / ersatzverkehr
+0866;Werfen;Werfen
+0873;Shuttleservice;Shuttleservice
+0898;MEITZNER;MEITZNER
+0998;Dienstfahrt;Nicht einsteigen / Dienstfahrt
+0999;MEITZNER / Verkehrsgesellschaft;MEITZNER
+1001;Herford;Herford
+1002;Bielefeld / Hauptbahnhof;Bielefeld / Hauptbahnhof
+1003;Löhne;Löhne
+1004;Bad Oeynhausen;Bad Oeynhausen
+1005;Minden;Minden
+1006;Bielefeld / Brackwede;Bielefeld / Brackwede
+1007;Gütersloh;Gütersloh
+1008;Osnabrück;Osnabrück
+1009;Osnabrück / Hauptbahnhof;Osnabrück / Hauptbahnhof
+1010;Bielefeld;Bielefeld
+1011;Rheda-Wiedenbrück;Rheda-Wiedenbrück
+1012;Rheine;Rheine
+1013;Ibbenbüren;Ibbenbüren
+1014;Lengerich;Lengerich
+1015;Münster;Münster
+1016;Vlotho;Vlotho
+1017;Lemgo;Lemgo
+1018;Bad Salzuflen;Bad Salzuflen
+1019;Detmold;Detmold
+1020;Paderborn / Hauptbahnhof;Paderborn / Hauptbahnhof
+1021;Holzminden;Holzminden
+1022;Höxter- / Ottbergen;Höxter- / Ottbergen
+1023;Brakel;Brakel
+1024;Bad   Driburg;Bad   Driburg
+1025;Altenbeken;Altenbeken
+1026;Bohmte;Bohmte
+1027;Soest / über Unna - Werl;Soest / über Unna - Werl
+1028;Holzwickede / über Werl - Unna;Holzwickede / über Werl - Unna
+1029;Unna;Unna
+1030;Dortmund Hbf / über Verl - Unna | Dortmund Hbf / Holzwickede | Dortmund Hbf / DO Flughafen;Dortmund Hbf / über Werl - Unna | Dortmund Hbf / Holzwickede | Dortmund Hbf / DO Flughafen
+1031;DORTMUND / Flughafen;DORTMUND / Flughafen
+1032;Hauptbahnhof;Hauptbahnhof
+1033;Bahnhof;Bahnhof
+1034;Leopoldstal;Leopoldstal
+1035;Paderborn;Paderborn
+1036;Kirchlengern;Kirchlengern
+1037;Hiddenhausen / Schweicheln;Hiddenhausen / Schweicheln
+1038;Bielefeld-Brake;Bielefeld-Brake
+1039;Rödinghausen;Rödinghausen
+1040;Bad       Holzhausen;Bad Holzhausen
+1041;Lübbecke;Lübbecke
+1042;Espelkamp;Espelkamp
+1043;Bruchmühlen;Bruchmühlen
+1044;Melle;Melle
+1045;Wissingen;Wissingen
+1046;Ibbenbüren-Esch;Ibbenbüren / Esch
+1047;Ibbenbüren / Laggenbeck;Ibbenbüren / Laggenbeck
+1048;Halle;Halle
+1049;Hamm;Hamm
+1050;Hamm (Westf.) / Hauptbahnhof;Hamm (Westf.) / Hauptbahnhof
+1051;Bielefeld         Ost;Bielefeld    Ost
+1052;Horn-Bad Meinberg;Horn-Bad Meinberg
+1053;HERFORD / Bahnhof;HERFORD / Lage | HERFORD / Bad Salzuflen
+1054;Detmold;DETMOLD / Lage | DETMOLD / Bad Salzuflen
+1554;BÜNDE / Bahnhof / ZOB;BÜNDE / Besenkamp | BÜNDE / Hunnebrock | BÜNDE / Bahnhof / ZOB
+1556;Enger - Kleinbahnhof;ENGER / Hunnebrock | ENGER / Besenkamp | ENGER / Kleinbahnhof
+3001;HERFORD  ZOB / über Sundern Mittelstr.;HERFORD / Hiddenhausen | HERFORD / Lippinghausen | HERFORD / Sundern Schule
+3002;Herford    ZOB;HERFORD / Hiddenhausen | HERFORD / Lippinghausen | HERFORD / Sundern
+3005;HERFORD / ZOB;HERFORD / Lippinghausen | HERFORD / Sundern
+3012;BÜNDE / Bahnhof / ZOB;BÜNDE / Hiddenhausen | BÜNDE / Lippinghausen | BÜNDE / Sundern
+3022;LIPPINGHAUSEN / Olof-Palme-Gesamtsch.;LIPPINGHAUSEN / Olof-Palme-Gesamts.
+3029;Besenkamp;Besenkamp / NICHT Enger
+3034;LIPPINGHAUSEN / Schulzentrum;LIPPINGHAUSEN / Schulzentrum
+3047;KIRCHLENGERN / Bahnhof;KIRCHLENGERN / Bahnhof | KIRCHLENGERN / Auf der Worth
+3051;Ortsverkehr / Hiddenhausen;Ortsverkehr / Hiddenhausen
+3056;Lippinghausen;Lippinghausen
+8001;Enger / Realschule;Enger / Realschule
+8002;Enger / Gymnasium;Enger / Gymnasium
+8003;Pödinghausen;Pödinghausen
+8004;Pödinghausen - / Oldinghausen;Pödinghausen - / Oldinghausen
+8081;LÖHNE / E-M-Remarque-Platz;LÖHNE / E-M-Remarque-Platz
+8091;Herford    ZOB;Herford    ZOB
+8095;HERFORD / Königin-Mathilde-Gym.;HERFORD / Königin-Mathilde-Gym.
+8101;BAD SALZUFLEN / ZOB;BAD SALZUFLEN / ZOB
+8105;HERFORD / Alter Markt;HERFORD / Alter Markt
+8106;HERFORD / Bahnhof;HERFORD / Bahnhof
+8124;EXTER;EXTER
+8198;ENGER / Gymnasium | ENGER / Realschule;ENGER / Gymnasium | ENGER / Realschule
+8226;SCHWEICHELN;SCHWEICHELN
+8781;HERFORD / Alter Markt | HERFORD / über Herford Bahnhof;HERFORD / Alter Markt | HERFORD / über Herford Bahnhof
+8784;HERFORD / Discothek  X | HERFORD / über Alter Markt | HERFORD / über Herford Bahnhof;HERFORD / Discothek  X | HERFORD / über Alter Markt | HERFORD / über Herford Bahnhof
+8791;LÖHNE OSTSCHEID / Schweicheln | LÖHNE OSTSCHEID / Kirchlengern | LÖHNE OSTSCHEID / Mennighüffen | LÖHNE OSTSCHEID / Tengern - Hüllhorst | LÖHNE OSTSCHEID / Schnathorst;LÖHNE OSTSCHEID / Schweicheln | LÖHNE OSTSCHEID / Kirchlengern | LÖHNE OSTSCHEID / Mennighüffen | LÖHNE OSTSCHEID / Tengern - Hüllhorst | LÖHNE OSTSCHEID / Schnathorst
+8794;VLOTHO BAHNHOF / H2O | VLOTHO BAHNHOF / Bad Salzuflen ZOB | VLOTHO BAHNHOF / Exter;VLOTHO BAHNHOF / H2O | VLOTHO BAHNHOF / Bad Salzuflen ZOB | VLOTHO BAHNHOF / Exter
+9999;;
